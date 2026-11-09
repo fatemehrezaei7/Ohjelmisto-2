@@ -9,5 +9,13 @@ Tehdyt tehtävät
 - Tehtävä 1: 1 p 
 - Tehtävä 2: 2 p
 - Tehtävä 3: 3 p
-- Tehtävä 4:
-- Tehtävä 5:
+- Tehtävä 4: 3 p
+- Tehtävä 7: 2 p
+
+** Yhteensä 11p **
+
+
+### JS moduuli 3 
+
+Tehdyt tehtävät
+- Tehtävä 1:
