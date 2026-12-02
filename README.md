@@ -22,3 +22,4 @@ Tehdyt tehtävät
 - Tehtävä 2: 2 p
 - Tehtävä 3: 2 p
 - Tehtävä 4: 2 p
+- Tehtävä 5: 2 p
