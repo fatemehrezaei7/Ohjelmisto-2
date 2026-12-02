@@ -15,7 +15,10 @@ Tehdyt tehtävät
 ** Yhteensä 11p **
 
 
-### JS moduuli 3 
+### JS moduuli 3 https://github.com/fatemehrezaei7/Ohjelmisto-2/tree/main/JavaScript%203
 
 Tehdyt tehtävät
-- Tehtävä 1:
+- Tehtävä 1: 2 p
+- Tehtävä 2: 2 p
+- Tehtävä 3: 2 p
+- Tehtävä 4: 2 p
