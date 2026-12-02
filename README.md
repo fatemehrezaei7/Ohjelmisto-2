@@ -23,3 +23,5 @@ Tehdyt tehtävät
 - Tehtävä 3: 2 p
 - Tehtävä 4: 2 p
 - Tehtävä 5: 2 p
+
+** Yhteensä 10p **
