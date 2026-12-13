@@ -39,14 +39,14 @@ Tehdyt tehtävät
 
 ** Yhteensä 11p **
 
-### Flask 
+### Flask https://github.com/fatemehrezaei7/Ohjelmisto-2/tree/main/Flask
 
 Tehvyt tehtävät
 - Tehtävä 10: 10p
 
 ** Yhteensä 10p **
 
-### JS moduuli 5 
+### JS moduuli 5 https://github.com/fatemehrezaei7/Ohjelmisto-2/tree/main/JavaScript%205
 
 Tehdyt tehtävät 
 - Tehtävä 3: 3p
