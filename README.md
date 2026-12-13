@@ -27,7 +27,7 @@ Tehdyt tehtävät
 ** Yhteensä 10p **
 
 
-### JS moduuli 4 
+### JS moduuli 4 https://github.com/fatemehrezaei7/Ohjelmisto-2/tree/main/JavaScript%204 
 
 Tehdyt tehtävät
 - Tehtävä 1: 2p
@@ -38,3 +38,16 @@ Tehdyt tehtävät
 - Tehtävä 10: 2p
 
 ** Yhteensä 11p **
+
+### Flask 
+
+Tehvyt tehtävät
+- Tehtävä 10: 10p
+
+** Yhteensä 10p **
+
+### JS moduuli 5 
+
+Tehdyt tehtävät 
+- Tehtävä 3: 3p
+- Tehtävä 4: 7p

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tehtävä 1</title>
+    <script src="teh1.js" defer></script>
+</head>
+<body>
+    <h1>Ilmoittautuminen</h1>
+    <form id="lomake">
+
+        <label for="name">Nimi:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Sähköposti</label></br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="age">Ikä:</label></br>
+        <input type="number" id="age" name="age"><br><br>
+
+        <label for="city">Kaupunki</label><br>
+        <select id="city" name="city">
+            <option value="Helsinki">Helsinki</option>
+            <option value="Vantaa">Vantaa</option>
+            <option value="Espoo">Espoo</option>
+        </select><br><br>
+
+        <input type="submit" value="Lähetä">
+    </form>
+    <p id="vastaus"></p>
+</body>
+</html>
